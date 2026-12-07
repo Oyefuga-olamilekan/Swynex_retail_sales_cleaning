@@ -1,0 +1,7 @@
+Test,Expected,Observed,Result
+No duplicate order_Id in clean record,0,0,Pass
+All date are parsed as YYYY-MM-DD,0,0,Pass
+No missing unit price in clean record,0,0,Pass
+Category are exactly 4 clean record,4,4,Pass
+Returned rows have blank total sales,0,0,Pass
+reconciliation =clean + quarantined + duplicate ,525,525,Pass
