@@ -1,0 +1,9 @@
+Description,Number of record,Action
+total record,525,copy
+duplicate removed,25,Removed 
+remaining record,500,quarantined
+Invalid date record,10,quarantined
+Missing price record,8,quarantined
+rows with both invalid date and missing unit price,1,counted once in quarantined
+Total quarantined,17,quarantined
+Total Sales ,"699,180",
